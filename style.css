@@ -1,0 +1,109 @@
+body{
+	margin:0px;
+	padding:0px;
+}
+/*Nav*/
+.nav{
+	height:70px;
+}
+.item{
+	margin:10px 0px 0px 15px;
+	float:left;
+}
+.a{
+	height:50px;
+}
+.a1{
+	width:450px;
+	padding-left:380px;
+	margin:9px 50px;
+	background-color:white;
+	border-radius:30px;
+}
+.a2{
+	margin-top:9px;
+}
+.a3{
+	border:1px solid gray;	
+}
+/*Sidebar*/
+.side{
+	height:100vh;
+	width:14vw;
+	float:left;
+	border-right:1px solid black;
+	border-bottom:1px solid black;
+}
+.sibar1{
+	height:275px;
+	padding:10px 0px 0px 60px;
+}
+.sibar1 img{
+	padding:0px 7px ;
+	height:15px;
+}
+.sibar3{
+	margin:0px 35px;
+	height:50px;
+	width:150px;
+	border-radius:30px;
+	border:1px solid rgb(0, 181, 151);
+	color:rgb(0, 181, 151);
+}
+/*Main*/
+.main{
+	height:100vh;
+	width:84vw;
+	float:left;
+}
+.m5{
+	padding:5px 50px;
+}
+.m1{
+	height:630px;
+}
+.m2{
+	height:300px;
+	margin-bottom:50px;
+}
+.music{
+	height:240px;
+	float:left;
+	padding:0px 8px;
+	margin:20px 0px;
+}
+img{
+	border-radius:10px;
+}
+audio{
+	margin:5px 1px 0px 1px;
+	height:30px;
+	width:150px;
+}
+.m3{
+
+}
+.m4{
+	margin:10px;
+}
+.footer{
+	height:280px;
+	width:185px;
+	float:left;
+}
+.ft{
+	margin:0px 5px 50px 0px;
+}
+.footer p{
+	margin:1px;
+}
+.footer1{
+	margin-left:20px;
+}
+.footer2{
+	float:right;
+}
+.footer2 img{
+	height:40px;
+	padding:0px 30px 0px 0px;
+}
